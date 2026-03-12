@@ -1,10 +1,10 @@
 # 👋 Hi, I'm Vaishnavi Metkar
 
-## Aspiring Data Scientist | Machine Learning Enthusiast
+## Aspiring Data Analyst and Data Scientist | Machine Learning Enthusiast
 
-I am an aspiring **Data Scientist** with a strong interest in **Machine Learning, Data Science, and AI-driven problem solving**. I enjoy transforming raw data into meaningful insights and building intelligent models to solve real-world problems.
+I am an aspiring **Data Analyst and Data Scientist** with a strong interest in **Machine Learning, Data Science, and AI-driven problem solving**. I enjoy transforming raw data into meaningful insights and building intelligent models to solve real-world problems.
 
-I have hands-on experience in **data analysis, classification, regression, recommendation systems, and exploratory data analysis**, along with exposure to **classical ML algorithms, ensemble methods, neural networks, and hybrid intelligence models**.
+I have hands-on experience in **data analysis, power bi, SQL, excel, classification, regression, recommendation systems, and exploratory data analysis**, along with exposure to **classical ML algorithms, ensemble methods, neural networks, and hybrid intelligence models**.
 
 I am a continuous learner, eager to explore emerging technologies and modern AI methodologies. I thrive in collaborative environments and believe every project is an opportunity to learn, grow, and create impact.
 
